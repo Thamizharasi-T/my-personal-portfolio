@@ -1,0 +1,226 @@
+/* Overall page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation bar */
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Sections */
+section {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+/* Home section */
+#home {
+    background-color: #dceeff;
+    padding: 100px 20px;
+}
+
+#home h1 {
+    font-size: 35px;
+    color: #164e80;
+}
+
+#home a {
+    display: inline-block;
+    background-color: #164e80;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Skills */
+#skills ul {
+    list-style: none;
+}
+
+#skills li {
+    padding: 8px;
+}
+
+/* Projects */
+#projects div {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Skills section - CSS Grid */
+#skills ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+#skills li {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 26px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+}
+
+
+/* Projects Section */
+#projects {
+    background-color: #f4f7fc;
+}
+
+#projects div {
+    background-color: white;
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Card Hover Effect */
+#projects div:hover {
+    transform: translateY(-8px);
+}
+
+#projects h3 {
+    color: #164e80;
+    margin-bottom: 12px;
+}
+
+#projects p {
+    color: #555;
+}
+
+
+/* Contact Section */
+#contact {
+    background-color: #dceeff;
+    padding: 60px 20px;
+}
+
+#contact h2 {
+    color: #164e80;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    margin: 10px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Navigation Hover Effect */
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #64b5f6;
+}
+
+/* Navigation spacing */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Button Hover Effect */
+#home a {
+    transition: all 0.3s ease;
+}
+
+#home a:hover {
+    background-color: #2878b8;
+    transform: scale(1.05);
+}
+
+/* Section Heading */
+section h2 {
+    margin-bottom: 25px;
+    color: #164e80;
+}
